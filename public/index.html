@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="RkhqPUx2risDotpwS4YrEEAkrNJevA9C1ROXEOsEyv8" />
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="description" content="【非官方・玩梗站】奶龍風格重製的竹科實中官網外觀，資料即時取自學校公開網站。公告免登入查詢。所有內容請以學校官網 www.nehs.hc.edu.tw 為準。">
+<link rel="canonical" href="https://hccvs.gdtw.qzz.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="國立新竹科學園區奶龍實驗高級中等學校（非官方）">
+<meta property="og:title" content="國立新竹科學園區奶龍實驗高級中等學校｜非官方玩梗站">
+<meta property="og:description" content="奶龍風格重製的竹科實中官網外觀（非官方）。公告免登入。內容以學校官網為準。">
+<meta property="og:url" content="https://hccvs.gdtw.qzz.io/">
+<meta property="og:image" content="https://hccvs.gdtw.qzz.io/img/nl0.webp">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "國立新竹科學園區奶龍實驗高級中等學校（非官方玩梗站）", "alternateName": "實中奶龍", "url": "https://hccvs.gdtw.qzz.io/", "inLanguage": "zh-Hant", "description": "非官方、純玩梗的竹科實中官網奶龍風格重製；資料來自學校公開網站，內容以學校官網為準。"}</script>
+<title>國立新竹科學園區奶龍實驗高級中等學校｜非官方玩梗站（竹科實中奶龍重製）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffdf7;--fg:#1a1a2e;--card:#fff;--primary:#ffcd00;--secondary:#fff3c4;--muted:#fff8e1;--mfg:#6b7280;--accent:#ff8c00;--border:#e8d5a3;--r:.625rem;--serif:"Playfair Display","Noto Serif TC",Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+body.locked{overflow:hidden}
+body.locked main,body.locked header,body.locked footer{filter:blur(6px);pointer-events:none;user-select:none}
+
+/* gate */
+#gate{position:fixed;inset:0;z-index:999;background:rgba(26,26,46,.72);display:flex;align-items:center;justify-content:center;padding:20px}
+#gate .box{background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:32px;border-top:8px solid var(--primary);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+#gate h2{font-family:var(--serif);margin:0 0 12px;font-size:26px}
+#gate p{margin:0 0 24px;font-size:17px;line-height:1.8}
+#gate .row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:12px 26px;font-weight:700;transition:.2s}
+.btn-y{background:var(--primary);color:var(--fg)}
+.btn-y:hover{background:#ffd633;transform:translateY(-1px)}
+.btn-o{background:transparent;border:2px solid var(--fg);color:var(--fg)}
+.btn-o:hover{background:var(--fg);color:#fff}
+.btn-w{background:#fff;color:var(--fg)}
+.btn-ghost{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn-ghost:hover{background:#fff;color:var(--fg)}
+#bye{display:none;position:fixed;inset:0;z-index:1000;background:var(--bg);align-items:center;justify-content:center;text-align:center;padding:20px;font-size:18px}
+
+/* top bar */
+.topbar{background:var(--fg);color:#fff;font-size:13px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:36px;gap:12px}
+.topbar .warn{color:var(--primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar nav a{opacity:.85;margin-left:4px}
+.topbar nav a:hover{opacity:1;color:var(--primary)}
+.topbar nav span{opacity:.4;margin:0 6px}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+header .wrap{display:flex;align-items:center;height:72px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.badge{width:46px;height:46px;border-radius:50%;background:var(--primary);display:grid;place-items:center;font-family:var(--serif);font-weight:900;font-size:22px;box-shadow:inset 0 -4px 0 var(--accent)}
+.brand b{display:block;font-family:var(--serif);font-size:17px;line-height:1.2}
+.brand small{display:block;font-size:11px;color:var(--mfg);letter-spacing:.04em}
+.menu{display:flex;gap:4px;margin-left:auto}
+.menu>li{list-style:none;position:relative}
+.menu>li>button{background:none;border:0;padding:10px 14px;border-radius:999px;font-weight:500;color:var(--fg)}
+.menu>li>button:hover,.menu>li.open>button{background:var(--secondary)}
+.drop{position:absolute;right:0;top:calc(100% + 8px);background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px;min-width:240px;box-shadow:0 20px 50px rgba(26,26,46,.12);display:none;max-height:70vh;overflow:auto}
+.menu>li.open .drop{display:block}
+.drop a{display:block;padding:7px 12px;border-radius:8px;font-size:14px}
+.drop a:hover{background:var(--muted);color:var(--accent)}
+.drop .sub{margin:2px 0 6px 12px;border-left:2px solid var(--secondary);padding-left:6px}
+.drop h6{margin:10px 12px 4px;font-size:12px;color:var(--mfg);font-weight:500}
+.drop.cols{display:none;grid-template-columns:repeat(2,minmax(160px,1fr));gap:0 8px;min-width:380px}
+.menu>li.open .drop.cols{display:grid}
+.hamb{display:none;margin-left:auto;background:var(--primary);border:0;border-radius:10px;width:44px;height:40px;font-size:20px}
+
+/* hero */
+.hero{position:relative;min-height:540px;display:flex;align-items:flex-end;overflow:hidden;background:var(--fg)}
+.hero .slides{position:absolute;inset:0}
+.hero .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
+.hero .slides img.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,26,46,.15) 0%,rgba(26,26,46,.85) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:64px;width:100%}
+.hero .kicker{display:inline-block;background:var(--primary);color:var(--fg);font-weight:700;border-radius:999px;padding:4px 14px;font-size:13px;margin-bottom:16px}
+.hero h1{font-family:var(--serif);color:#fff;font-size:clamp(36px,6vw,72px);line-height:1.1;margin:0 0 28px;max-width:900px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.dots{position:absolute;right:24px;bottom:24px;z-index:3;display:flex;gap:8px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.5);padding:0}
+.dots button.on{background:var(--primary);width:28px;border-radius:999px}
+
+/* stats */
+.stats{background:var(--primary)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 16px;text-align:center;border-right:1px solid rgba(26,26,46,.12)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--serif);font-size:40px;line-height:1.1}
+.stat span{display:block;font-weight:700;margin-top:6px}
+.stat small{color:rgba(26,26,46,.65)}
+
+/* sections */
+section{padding:80px 0}
+.sec-h{text-align:center;margin-bottom:40px}
+.sec-h h2{font-family:var(--serif);font-size:clamp(30px,4vw,44px);margin:0 0 8px}
+.sec-h p{color:var(--mfg);margin:0}
+.sec-h h2::after{content:"";display:block;width:60px;height:5px;background:var(--primary);border-radius:3px;margin:14px auto 0}
+.alt{background:var(--muted)}
+
+/* quick links */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.q{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px 20px;display:flex;align-items:center;gap:16px;transition:.25s}
+.q:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(255,140,0,.18);border-color:var(--primary)}
+.q img{width:52px;height:52px;object-fit:contain;background:var(--secondary);border-radius:14px;padding:8px}
+.q b{font-size:17px}
+.q small{display:block;color:var(--mfg);font-size:12px}
+
+/* units */
+.units{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ucard{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--border)}
+.ucard h3{margin:0;background:var(--fg);color:#fff;padding:18px 22px;font-family:var(--serif);font-size:22px;display:flex;justify-content:space-between;align-items:center}
+.ucard h3 i{font-style:normal;background:var(--primary);color:var(--fg);font-size:12px;border-radius:999px;padding:2px 10px;font-family:"Noto Sans TC"}
+.ucard ul{list-style:none;margin:0;padding:14px}
+.ucard li a{display:flex;justify-content:space-between;padding:9px 10px;border-radius:10px}
+.ucard li a::after{content:"→";color:var(--accent);opacity:0;transition:.2s}
+.ucard li a:hover{background:var(--muted)}
+.ucard li a:hover::after{opacity:1}
+.ucard .sub a{padding-left:26px;font-size:14px;color:#444}
+
+/* tabs common */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:24px}
+.tabs button{border:2px solid var(--border);background:var(--card);border-radius:999px;padding:8px 18px;font-weight:500;color:var(--fg)}
+.tabs button.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.tabs button:hover:not(.on){border-color:var(--primary)}
+
+/* featured */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.feat .img{border-radius:20px;overflow:hidden;background:var(--secondary);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.feat .img img{width:100%;height:100%;object-fit:cover}
+.flist{list-style:none;margin:0;padding:0}
+.flist li{border-bottom:1px dashed var(--border)}
+.flist a,.flist button{display:block;width:100%;text-align:left;background:none;border:0;padding:14px 4px;color:var(--fg);font-size:16px}
+.flist a:hover,.flist button:hover{color:var(--accent)}
+.more{display:inline-block;margin-top:16px;color:var(--accent);font-weight:700;background:none;border:0;padding:0}
+
+/* news board */
+.board{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:26px}
+.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:18px}
+.filters label{font-size:13px;color:var(--mfg);display:flex;flex-direction:column;gap:4px}
+.filters select,.filters input{border:2px solid var(--border);border-radius:12px;padding:9px 12px;font:inherit;background:var(--bg);min-width:160px}
+.filters input{min-width:240px}
+.filters select:focus,.filters input:focus{outline:0;border-color:var(--primary)}
+.filters .grow{flex:1}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--mfg);font-weight:500;padding:10px 8px;border-bottom:2px solid var(--fg);cursor:pointer;white-space:nowrap;user-select:none}
+th.sorted{color:var(--fg)}
+th .ar{color:var(--accent)}
+td{padding:13px 8px;border-bottom:1px solid #f1e6c8;vertical-align:top}
+td.d{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mfg);font-size:14px;width:110px}
+td.u{white-space:nowrap;font-size:13px;width:110px}
+td.u span{background:var(--secondary);border-radius:999px;padding:2px 10px}
+td.c{text-align:right;color:var(--mfg);font-size:14px;width:70px}
+td.t a:hover{color:var(--accent);text-decoration:underline}
+.pin{display:inline-block;background:var(--accent);color:#fff;font-size:11px;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:2px}
+.pager{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:20px;align-items:center}
+.pager button{min-width:38px;height:38px;border-radius:10px;border:1px solid var(--border);background:var(--card)}
+.pager button.on{background:var(--primary);border-color:var(--primary);font-weight:700}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager .info{color:var(--mfg);font-size:13px;margin:0 8px}
+.loading{padding:40px;text-align:center;color:var(--mfg)}
+
+/* links */
+.linkgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.lg{background:var(--card);border-radius:18px;padding:20px;border:1px solid var(--border)}
+.lg h4{margin:0 0 10px;font-family:var(--serif);font-size:18px}
+.lg a{display:block;padding:5px 0;font-size:14px;color:#333}
+.lg a:hover{color:var(--accent)}
+.lg .sub{padding-left:12px;border-left:2px solid var(--secondary);margin:2px 0 6px}
+.lg .sub a{font-size:13px;color:#555}
+
+/* cta band */
+.band{background:var(--fg);color:#fff;border-radius:28px;padding:50px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.band h2{font-family:var(--serif);font-size:clamp(28px,4vw,42px);margin:0}
+.band h2 em{color:var(--primary);font-style:normal}
+.band .row{display:flex;gap:12px;flex-wrap:wrap}
+
+footer{background:var(--fg);color:rgba(255,255,255,.8);padding:60px 0 30px;margin-top:80px}
+footer .grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+footer h5{color:#fff;font-size:15px;margin:0 0 12px}
+footer a{display:block;padding:3px 0;font-size:14px}
+footer a:hover{color:var(--primary)}
+footer .disc{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .disc b{color:var(--primary)}
+
+/* modal */
+#modal{position:fixed;inset:0;z-index:200;background:rgba(26,26,46,.6);display:none;align-items:center;justify-content:center;padding:20px}
+#modal.on{display:flex}
+#modal .box{background:var(--card);border-radius:20px;width:min(1000px,100%);max-height:90vh;display:flex;flex-direction:column;overflow:hidden}
+#modal .hd{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid var(--border);background:var(--muted)}
+#modal .hd b{font-family:var(--serif);font-size:18px}
+#modal .hd button{border:0;background:var(--fg);color:#fff;border-radius:999px;width:34px;height:34px}
+#modal .bd{overflow:auto;padding:20px;flex:1}
+#modal iframe.f{width:100%;height:70vh;border:0}
+#modal .mlist a{display:block;padding:10px 0;border-bottom:1px dashed var(--border)}
+#modal .mlist a:hover{color:var(--accent)}
+
+@media(max-width:1000px){
+  .menu{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);flex-direction:column;padding:10px 20px 20px;border-bottom:1px solid var(--border);max-height:80vh;overflow:auto}
+  .menu.show{display:flex}
+  .drop,.drop.cols{position:static;box-shadow:none;min-width:0;border:0;background:var(--muted)}
+  .menu>li.open .drop.cols{grid-template-columns:1fr 1fr}
+  .hamb{display:block}
+  .quick,.linkgrid{grid-template-columns:repeat(2,1fr)}
+  .units,.feat{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  footer .grid{grid-template-columns:1fr 1fr}
+  .topbar .warn{display:none}
+}
+@media(max-width:640px){
+  .quick{grid-template-columns:1fr}
+  .linkgrid{grid-template-columns:1fr}
+  .hero{min-height:440px}
+  .band{padding:30px}
+  td.u,th.u,td.c,th.c{display:none}
+  .filters input,.filters select{min-width:0;width:100%}
+  .filters label{width:100%}
+  .brand small{display:none}
+}
+
+/* ===== 奶龍元素 ===== */
+.nl{display:inline-block;width:1em;height:1em;vertical-align:-.15em;object-fit:contain}
+@keyframes nl-bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+@keyframes nl-jump{0%,100%{transform:translateY(0) scale(1,1)}30%{transform:translateY(0) scale(1.1,.88)}60%{transform:translateY(-22px) scale(.94,1.06)}}
+@keyframes nl-float{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-20vh) rotate(360deg)}}
+@keyframes nl-wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+#nl-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+#nl-bg img{position:absolute;top:0;opacity:.16;object-fit:contain;animation:nl-float linear infinite}
+main,footer,.topbar{position:relative;z-index:1}
+.badge{background:none;box-shadow:none;width:52px;height:52px}
+.badge img{width:52px;height:52px;object-fit:contain;animation:nl-bob 3s ease-in-out infinite}
+.brand:hover .badge img{animation:nl-wig .5s 2}
+.hero .mascot{position:absolute;right:6%;bottom:40px;z-index:3;width:min(280px,30vw);cursor:pointer;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.hero .mascot img{object-fit:contain;width:100%;height:auto;display:block;animation:nl-bob 3.2s ease-in-out infinite}
+.bubble{position:absolute;top:-40px;left:-90px;background:#fff;color:var(--fg);font-weight:700;border-radius:18px;padding:10px 16px;font-size:15px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.bubble::after{content:"";position:absolute;right:26px;bottom:-10px;border:10px solid transparent;border-top-color:#fff;border-bottom:0}
+.sec-h h2 .nl{width:1.1em;height:1.1em;margin-right:.25em;animation:nl-bob 2.6s ease-in-out infinite}
+.sec-h h2::after{width:120px;height:10px;border-radius:999px;background:repeating-linear-gradient(90deg,var(--primary) 0 16px,var(--accent) 16px 22px)}
+.stat{position:relative}
+.stat .nl{position:absolute;top:10px;right:12px;width:30px;height:30px}
+.stat:hover .nl{animation:nl-jump .6s}
+.q{position:relative;overflow:hidden}
+.q .peek{position:absolute;right:-10px;bottom:-40px;width:64px;height:64px;transition:.3s;opacity:0}
+.q:hover .peek{bottom:-12px;opacity:1}
+.ucard h3{background:linear-gradient(135deg,#1a1a2e,#2d2d4a)}
+.ucard h3 .nl{width:32px;height:32px;margin-right:8px;vertical-align:-8px}
+.loading .nl{width:56px;height:56px;display:block;margin:0 auto 8px;animation:nl-jump .8s ease-in-out infinite}
+#gate .box{text-align:center;margin-top:60px}
+#gate .gate-nl{width:120px;height:120px;display:block;margin:-100px auto 6px;animation:nl-bob 2.4s ease-in-out infinite}
+#gate .row{justify-content:center}
+#bye .nl{width:140px;height:140px;display:block;margin:0 auto 16px;animation:nl-wig 1s infinite;filter:grayscale(.5)}
+.band{position:relative;overflow:hidden}
+.band>*{position:relative;z-index:1}
+.band .nl-big{position:absolute;z-index:0;right:-30px;bottom:-60px;width:230px;height:230px;opacity:.25;transform:rotate(-12deg)}
+.marquee{position:relative;z-index:1;background:var(--primary);overflow:hidden;white-space:nowrap;border-top:3px solid var(--fg);border-bottom:3px solid var(--fg);margin-top:80px}
+.marquee div{display:inline-block;padding:10px 0;font-weight:900;font-family:var(--serif);font-size:20px;animation:mq 40s linear infinite}
+.marquee .nl{width:28px;height:28px;margin:0 14px;vertical-align:-7px}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+footer{margin-top:0}
+footer .fl-nl{width:90px;height:90px;float:right;animation:nl-wig 2s ease-in-out infinite}
+#nl-pet{position:fixed;left:18px;bottom:18px;z-index:150;width:84px;height:84px;cursor:pointer;filter:drop-shadow(0 8px 14px rgba(0,0,0,.25))}
+#nl-pet img{object-fit:contain;width:100%;height:100%;animation:nl-bob 2.8s ease-in-out infinite}
+#nl-pet .bubble{left:84px;top:6px;font-size:13px;opacity:0;transition:.3s;pointer-events:none}
+#nl-pet .bubble::after{left:-8px;right:auto;bottom:12px;border:8px solid transparent;border-right-color:#fff;border-left:0}
+#nl-pet.talk .bubble{opacity:1}
+body.locked #nl-pet{display:none}
+.burst{position:fixed;pointer-events:none;z-index:300;width:36px;height:36px;transition:transform .9s cubic-bezier(.2,.8,.3,1),opacity .9s}
+@media(max-width:640px){.hero .mascot{width:130px;right:10px;bottom:auto;top:30px}.hero .mascot .bubble{display:none}#nl-pet{width:60px;height:60px}#nl-pet .bubble{left:60px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+#corner{position:fixed;right:14px;bottom:0;z-index:150;width:120px;cursor:pointer;filter:drop-shadow(0 8px 14px rgba(0,0,0,.25));transform-origin:bottom center;animation:cn-idle 3.4s ease-in-out infinite}
+#corner img{width:100%;display:block}
+#corner:hover{animation:cn-shake .35s infinite}
+#corner .bubble{position:absolute;right:96%;bottom:70%;white-space:nowrap;background:#1a1a2e;color:#ffcd00;font-weight:800;padding:8px 12px;border-radius:14px;font-size:13px;opacity:0;transform:translateY(6px);transition:.2s;pointer-events:none}
+#corner.talk .bubble{opacity:1;transform:none}
+@keyframes cn-idle{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-2deg)}}
+@keyframes cn-shake{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@media(max-width:640px){#corner{width:78px;right:6px}}
+/* 原生公告 */
+.art-meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#555;padding-bottom:12px;border-bottom:2px dashed var(--border);margin-bottom:14px}
+.art-files{background:#fff8d6;border:2px solid #ffcd00;border-radius:14px;padding:12px 14px;margin-bottom:16px}
+.art-files b{display:block;margin-bottom:6px}
+.art-files a{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px dashed #e8c95a;word-break:break-all}
+.art-files a:first-of-type{border-top:0}
+.art-files small{color:#888;white-space:nowrap}
+.art-body{line-height:1.85;font-size:16px;word-break:break-word}
+.art-body img{max-width:100%;height:auto;border-radius:10px}
+.art-body iframe{width:100%;min-height:60vh;border:0;border-radius:10px}
+.art-body table{border-collapse:collapse;max-width:100%;display:block;overflow:auto;font-size:14px}
+.art-body td,.art-body th{border:1px solid #e5dcc0;padding:4px 8px}
+.art-body a{color:var(--accent);text-decoration:underline}
+.art-foot{margin-top:18px;padding-top:14px;border-top:2px dashed var(--border);text-align:right}
+
+/* 通用：不准任何東西把頁面撐寬 */
+html,body{max-width:100%;overflow-x:hidden}
+#nl-bg{width:100vw;max-width:100%}
+td.t{word-break:break-word;overflow-wrap:anywhere}
+table{table-layout:fixed}
+th.d,td.d{width:96px}
+th.u,td.u{width:110px}
+th.c,td.c{width:64px}
+#modal .hd{gap:12px}
+#modal .hd b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.35}
+#modal .hd button{flex:0 0 auto}
+@media(max-width:640px){
+  .wrap{padding-left:14px;padding-right:14px}
+  section{padding-top:44px;padding-bottom:44px}
+  .board{padding:14px;border-radius:16px}
+  /* 公告表：改卡片列，日期在上、標題在下 */
+  .board table,.board tbody,.board tr,.board td{display:block;width:auto}
+  .board thead{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
+  .board thead tr{display:flex;gap:6px}
+  .board th{display:inline-block!important;border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;width:auto!important}
+  .board th.u,.board th.c{display:inline-block!important}
+  .board tr{padding:12px 2px;border-bottom:1px solid #f1e6c8}
+  .board td{border:0;padding:0}
+  .board td.d{font-size:12px;width:auto;margin-bottom:4px}
+  .board td.u,.board td.c{display:none}
+  .board td.t a{font-size:15px;line-height:1.5}
+  .filters{gap:10px}
+  .filters .btn{flex:1}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:-14px;margin-right:-14px;padding:0 14px 4px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:0 0 auto;padding:9px 16px}
+  .pager button{min-width:40px;height:40px}
+  .pager .info{width:100%;text-align:center;margin-top:6px}
+  .hero{min-height:0}
+  .hero .wrap{padding-top:40px;padding-bottom:70px}
+  .hero h1{font-size:27px;line-height:1.35;padding-right:110px}
+  .hero .kicker{font-size:12px}
+  .hero .cta{flex-wrap:wrap;gap:8px}
+  .hero .cta .btn{flex:1 1 auto;text-align:center;padding:11px 14px}
+  .hero .mascot{width:100px;top:18px}
+  .stats .wrap{gap:10px}
+  .stat small{font-size:12px}
+  .band{padding:24px;border-radius:20px}
+  .band .nl-big{width:150px;height:150px;right:-20px;bottom:-30px}
+  .band .row .btn{flex:1 1 auto;text-align:center}
+  /* 浮動角色縮小、不擋內容、不擋點擊 */
+  #nl-pet{width:52px;height:52px;left:8px;bottom:10px}
+  #corner{width:64px;right:4px}
+  #nl-pet .bubble,#corner .bubble{font-size:12px;padding:6px 10px}
+  #corner .bubble{right:90%}
+  #nl-bg img{opacity:.08}
+  /* 公告視窗：全螢幕 sheet */
+  #modal{padding:0;align-items:flex-end}
+  #modal .box{width:100%;max-height:92vh;height:92vh;border-radius:20px 20px 0 0}
+  #modal .hd{padding:12px 14px}
+  #modal .hd b{font-size:15px}
+  #modal .hd button{width:40px;height:40px;font-size:18px}
+  #modal .bd{padding:14px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .art-meta{font-size:12px;gap:4px 12px}
+  .art-body{font-size:15px}
+  .art-body iframe{min-height:50vh}
+  .art-foot{text-align:center}
+  .art-foot .btn{display:block}
+  /* 選單 */
+  .menu{top:64px;max-height:calc(100vh - 64px)}
+  .menu>li>button{width:100%;text-align:left;padding:14px 4px;font-size:16px}
+  .drop a{padding:10px 8px;display:block}
+}
+@media(max-width:380px){.hero h1{font-size:24px;padding-right:90px}.hero .mascot{width:84px}}
+/* 視窗開著時鎖住背景捲動 */
+body.modal-open{overflow:hidden}
+
+.art-body img:not(.an1):not([data-emoji]){width:auto!important;height:auto!important;max-width:100%!important;object-fit:contain!important}
+.art-body img.an1,.art-body img[data-emoji]{max-width:none!important;border-radius:0}
+/* Excel 貼入的榜單不是圖片，是寬表格；不可套全站 fixed layout 硬壓成手機寬 */
+.art-body table{table-layout:auto!important;width:max-content!important;min-width:100%!important;max-width:none!important;display:table!important;overflow:visible!important}
+.art-body{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+#corner .bubble{top:auto;left:auto;right:calc(100% + 10px);bottom:60%;width:max-content;max-width:min(220px,calc(100vw - 100px));height:auto;white-space:normal;overflow-wrap:anywhere;line-height:1.5;background:#fff8e1;color:#1a1a2e;border:2px solid #1a1a2e;box-sizing:border-box}
+#corner .bubble::after{inset:auto;left:100%;top:50%;width:0;height:0;border:8px solid transparent;border-left-color:#1a1a2e;transform:translateY(-50%)}
+#nl-pet .bubble{white-space:normal;width:max-content;max-width:min(220px,calc(100vw - 90px));height:auto;overflow-wrap:anywhere;line-height:1.5;box-sizing:border-box}
+</style>
+</head>
+<body class="locked">
+<div id="nl-bg" aria-hidden="true"></div>
+
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-t">
+  <div class="box">
+    <img class="gate-nl" src="/img/nl1.webp?v=2" alt="" loading="lazy" draggable="false"><h2 id="gate-t">⚡⚡ 雷霆警告：前方高能奶龍出沒 ⚡⚡</h2>
+    <p>此網頁非官方，純玩梗，所有內容請以學校官網爲準，本平臺不負任何責任。</p>
+    <div class="row">
+      <button class="btn btn-y" id="agree">我同意，並願意被奶龍吃掉</button>
+      <button class="btn btn-o" id="disagree">我拒絕（奶龍會哭）</button>
+    </div>
+  </div>
+</div>
+<div id="bye"><div><img class="nl" src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false">你拒絕了奶龍。奶龍不哭，奶龍只是去頂樓吹了一下風，順便把你的段考成績吹走了。<br><br><a class="btn btn-y" href="https://www.nehs.hc.edu.tw/home">前往學校官網</a></div></div>
+
+<div class="topbar"><div class="wrap">
+  <div class="warn">非官方 · 純玩梗 · 內容以學校官網為準 · 奶龍不背鍋</div>
+  <nav>
+    <a href="https://www.nehs.hc.edu.tw/ischool/config/login.php" target="_blank" rel="noopener">登入</a><span>|</span>
+    <a href="https://engweb.nehs.hc.edu.tw/" target="_blank" rel="noopener">English</a><span>|</span>
+    <a href="https://www.nehs.hc.edu.tw/home" target="_blank" rel="noopener">官方網站</a>
+  </nav>
+</div></div>
+
+<header><div class="wrap">
+  <a class="brand" href="#top"><div class="badge"><img src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false"></div><div><b>國立新竹科學園區奶龍實驗高級中等學校</b><small>奶龍大學 · 實中分校 · 第 114514 次重生</small></div></a>
+  <button class="hamb" id="hamb" aria-label="選單">☰</button>
+  <ul class="menu" id="menu"></ul>
+</div></header>
+
+<main id="top">
+  <div class="hero">
+    <div class="slides" id="slides"></div>
+    <div class="wrap">
+      <span class="kicker">⚡ 雷霆認證 · 奶龍坐鎮 · 教官看了都沉默 ⚡</span>
+      <h1>重生回到國三那年，<br>我含淚填下了實中，<br>這次我要讓排名記住我的名字</h1>
+      <div class="cta">
+        <a class="btn btn-y" href="https://www.nehs.hc.edu.tw/?cat=5" target="_blank" rel="noopener">入學資訊（免試入學也免不了段考）</a>
+        <a class="btn btn-ghost" href="#news">最新消息（燙嘴）</a>
+        <a class="btn btn-ghost" href="https://www.nehs.hc.edu.tw/?cat=1" target="_blank" rel="noopener">行事曆</a>
+      </div>
+    </div>
+    <div class="dots" id="dots"></div>
+    <div class="mascot" id="mascot"><div class="bubble" id="mbub">我是奶龍！我才是奶龍！</div><img src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false" id="mimg"></div>
+  </div>
+
+  <div class="stats"><div class="wrap">
+    <div class="stat"><img class="nl" src="/img/nl1.webp?v=2" alt="" loading="lazy" draggable="false"><b id="st-news">—</b><span>校園公告</span><small>每一則都是奶龍用肚子壓出來的，所以很平</small></div>
+    <div class="stat"><img class="nl" src="/img/nl2.webp?v=2" alt="" loading="lazy" draggable="false"><b>5</b><span>部別</span><small>五個部別一條龍，奶龍從幼兒園讀到高三還沒畢業</small></div>
+    <div class="stat"><img class="nl" src="/img/nl3.webp?v=2" alt="" loading="lazy" draggable="false"><b>10</b><span>行政單位</span><small>十位長老鎮守實中，公文跑一趟要抽號碼牌</small></div>
+    <div class="stat"><img class="nl" src="/img/nl4.webp?v=2" alt="" loading="lazy" draggable="false"><b id="st-age">43</b><span>週年</span><small>1983 年創校，奶龍重修次數快要追上校齡</small></div>
+  </div></div>
+
+  <section><div class="wrap">
+    <div class="sec-h"><h2><img class="nl" src="/img/nl5.webp?v=2" alt="" loading="lazy" draggable="false">快速入口</h2><p>點下去的那一刻，命運齒輪開始轉動，最後被科展實驗卡住</p></div>
+    <div class="quick" id="quick"></div>
+  </div></section>
+
+  <section class="alt" id="units"><div class="wrap">
+    <div class="sec-h"><h2><img class="nl" src="/img/nl6.webp?v=2" alt="" loading="lazy" draggable="false">學校單位</h2><p>每個處室都是某個人的白月光，也是實驗室的器材保管人</p></div>
+    <div class="units" id="unitcards"></div>
+  </div></section>
+
+  <section id="feat"><div class="wrap">
+    <div class="sec-h"><h2><img class="nl" src="/img/nl7.webp?v=2" alt="" loading="lazy" draggable="false">焦點專區</h2><p>榜單上沒有你的名字？沒關係，奶龍幫你在夢裡錄取台大醫科</p></div>
+    <div class="tabs" id="ftabs"></div>
+    <div class="feat"><div class="img" id="fimg"></div><div><ul class="flist" id="flist"></ul><button class="more" id="fmore">» 更多</button></div></div>
+  </div></section>
+
+  <section class="alt" id="news"><div class="wrap">
+    <div class="sec-h"><h2><img class="nl" src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false">最新消息</h2><p>即時同步。除非資訊室剛好把正式站當測試站</p></div>
+    <div class="tabs" id="ntabs"></div>
+    <div class="board">
+      <form class="filters" id="nf">
+        <label>單位<select id="nunit"></select></label>
+        <label>類別<select id="nattr"><option value="-1">全部</option></select></label>
+        <label class="grow">輸入關鍵字<input id="nkw" type="search" placeholder="搜尋標題…"></label>
+        <button class="btn btn-y" type="submit">開始搜尋</button>
+      </form>
+      <table><thead><tr>
+        <th data-f="time" class="d">時間 <span class="ar"></span></th>
+        <th data-f="title">標題 <span class="ar"></span></th>
+        <th data-f="issuer" class="u">發佈 <span class="ar"></span></th>
+        <th data-f="clicks" class="c" style="text-align:right">點閱 <span class="ar"></span></th>
+      </tr></thead><tbody id="nbody"></tbody></table>
+      <div class="pager" id="npager"></div>
+    </div>
+  </div></section>
+
+  <section id="links"><div class="wrap">
+    <div class="sec-h"><h2><img class="nl" src="/img/nl1.webp?v=2" alt="" loading="lazy" draggable="false">相關連結</h2><p>連結很多，請勿一次全點，奶龍的記憶體跟實驗數據一樣會爆</p></div>
+    <div class="linkgrid" id="linkgrid"></div>
+  </div></section>
+
+  <div class="wrap"><div class="band"><img class="nl-big" src="/img/nl4.webp?v=2" alt="" loading="lazy" draggable="false">
+    <h2>學測前一晚，<em>奶龍把實驗報告寫成一首詩</em></h2>
+    <div class="row">
+      <a class="btn btn-y" href="https://www.nehs.hc.edu.tw/?cat=5" target="_blank" rel="noopener">入學資訊</a>
+      <a class="btn btn-ghost" href="https://www.facebook.com/nehs.hc" target="_blank" rel="noopener">Facebook 粉絲專頁</a>
+      <a class="btn btn-ghost" href="https://eliteracy.edu.tw/Shorts/xiaohongshu.html" target="_blank" rel="noopener">數位素養宣導</a>
+    </div>
+  </div></div>
+</main>
+
+<div class="marquee" aria-hidden="true"><div>奶龍 <img class="nl" src="/img/nl2.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl3.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl4.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl5.webp?v=2" alt="" loading="lazy" draggable="false">奶龍 <img class="nl" src="/img/nl6.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl7.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl1.webp?v=2" alt="" loading="lazy" draggable="false">奶龍 <img class="nl" src="/img/nl2.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl3.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl4.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl5.webp?v=2" alt="" loading="lazy" draggable="false">奶龍 <img class="nl" src="/img/nl6.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl7.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl1.webp?v=2" alt="" loading="lazy" draggable="false">奶龍 <img class="nl" src="/img/nl2.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl3.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl4.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl5.webp?v=2" alt="" loading="lazy" draggable="false">奶龍 <img class="nl" src="/img/nl6.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl7.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl1.webp?v=2" alt="" loading="lazy" draggable="false">奶龍 <img class="nl" src="/img/nl2.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl3.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl4.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl5.webp?v=2" alt="" loading="lazy" draggable="false">奶龍 <img class="nl" src="/img/nl6.webp?v=2" alt="" loading="lazy" draggable="false"> 實中 <img class="nl" src="/img/nl7.webp?v=2" alt="" loading="lazy" draggable="false"> 一週七天五天都在壞 · 剩下兩天在補考 <img class="nl" src="/img/nl0.webp?v=2" alt="" loading="lazy" draggable="false"> 我是奶龍我才是奶龍 · 你是奶龍那我是誰 <img class="nl" src="/img/nl1.webp?v=2" alt="" loading="lazy" draggable="false"></div></div>
+<footer><div class="wrap">
+  <div class="grid">
+    <div><img class="fl-nl" src="/img/nl2.webp?v=2" alt="" loading="lazy" draggable="false"><h5>國立新竹科學園區奶龍實驗高級中等學校</h5><p style="margin:0;font-size:14px;line-height:1.9">300094 新竹市介壽路300號<br>電話：(03)5777011<br>版權所有 @ 國立實中高級中學. All right reserved.</p></div>
+    <div><h5>快速入口</h5><div id="fq1"></div></div>
+    <div><h5>學生系統</h5><div id="fq2"></div></div>
+    <div><h5>網站</h5>
+      <a href="https://www.nehs.hc.edu.tw/home" target="_blank" rel="noopener">學校官網</a>
+      <a href="https://www.nehs.hc.edu.tw/ischool/config/login.php" target="_blank" rel="noopener">登入</a>
+      <a href="https://engweb.nehs.hc.edu.tw/" target="_blank" rel="noopener">English</a>
+      <a href="https://www.facebook.com/nehs.hc" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.efroip.com" target="_blank" rel="noopener">原站建置：數位果子</a>
+    </div>
+  </div>
+  <div class="disc"><span><b>此網頁非官方，純玩梗</b>，所有內容請以學校官網爲準，本平臺不負任何責任。</span><span>外觀致敬 奶龍大學 · 奶龍 24 小時在線，因為奶龍沒有家，也沒有學籍</span></div>
+</div></footer>
+
+<div id="nl-pet" title="摸摸奶龍"><div class="bubble" id="pbub"></div><img src="/img/nl3.webp?v=2" alt="" loading="lazy" draggable="false" id="pimg"></div>
+<div id="corner" title="?"><div class="bubble" id="cbub"></div><img src="/img/corner.webp?v=2" alt="" draggable="false"></div>
+<div id="modal" role="dialog" aria-modal="true"><div class="box"><div class="hd"><b id="mt"></b><button id="mx" aria-label="關閉">✕</button></div><div class="bd" id="mb"></div></div></div>
+
+<script>
+/* ===== 全站 API 快取（瀏覽器端）=====
+ * 所有 /api/* GET 一律經過這層：
+ *  - 新鮮（未過 TTL）→ 直接回快取，不打網路
+ *  - 過期但有舊資料 → 先回舊的（秒開），背景抓新的寫回快取
+ *  - 沒快取 → 正常抓
+ * 二進位檔（/api/file）走 Cache Storage，其餘 JSON/HTML 走 localStorage。 */
+(()=>{
+  const NS='hcvs-naiwa-c1:';
+  // 各端點新鮮度（毫秒）：公告變動快，課表/單位頁慢
+  const TTL=[[/^\/api\/news/,3*60e3],[/^\/api\/unews/,5*60e3],[/^\/api\/(tab|tabc|carousel)/,15*60e3],
+             [/^\/api\/(show|page|mshow|alumni)/,30*60e3],[/^\/api\/ct/,6*3600e3],[/^\/api\/file/,24*3600e3]];
+  const MAXAGE=7*24*3600e3; // 超過 7 天的舊資料不拿來先頂
+  const ttlOf=p=>{for(const[r,t]of TTL)if(r.test(p))return t;return 0;};
+  const orig=window.fetch.bind(window);
+  const lsGet=k=>{try{return JSON.parse(localStorage.getItem(NS+k)||'null')}catch(e){return null}};
+  const lsPut=(k,v)=>{const s=JSON.stringify(v);try{localStorage.setItem(NS+k,s)}catch(e){prune();try{localStorage.setItem(NS+k,s)}catch(e2){}}};
+  function prune(){ // 滿了：刪最舊的一半
+    const ks=Object.keys(localStorage).filter(k=>k.startsWith(NS)).map(k=>{let t=0;try{t=JSON.parse(localStorage.getItem(k)).t||0}catch(e){}return[k,t]}).sort((a,b)=>a[1]-b[1]);
+    ks.slice(0,Math.max(1,ks.length>>1)).forEach(([k])=>localStorage.removeItem(k));
+  }
+  const mk=(c)=>new Response(c.b,{status:200,headers:{'content-type':c.ty,'x-naiwa-cache':'hit'}});
+  const inflight=new Map(); // 同一個 key 同時只打一次
+  function fill(url,key){
+    if(inflight.has(key))return inflight.get(key).then(r=>r.clone());
+    const p=fill0(url,key).finally(()=>inflight.delete(key));inflight.set(key,p);return p.then(r=>r.clone());
+  }
+  async function fill0(url,key){
+    const r=await orig(url);
+    if(r.ok){const ty=r.headers.get('content-type')||'';const b=await r.clone().text();const old=lsGet(key);lsPut(key,{t:Date.now(),ty,b});
+      if(old&&old.b!==b)window.dispatchEvent(new CustomEvent('naiwa-fresh',{detail:{key,body:b}}));}
+    return r;
+  }
+  // 二進位（PDF/圖片）：Cache Storage
+  async function fileFetch(url,key,ttl){
+    if(!('caches' in window))return orig(url);
+    const c=await caches.open('hcvs-naiwa-files');const hit=await c.match(key);
+    const age=hit?Date.now()-(+hit.headers.get('x-naiwa-t')||0):Infinity;
+    const refresh=async()=>{const r=await orig(url);if(r.ok){const b=await r.clone().blob();
+      await c.put(key,new Response(b,{headers:{'content-type':r.headers.get('content-type')||'','x-naiwa-t':String(Date.now())}}));}return r;};
+    if(hit&&age<ttl)return hit;
+    if(hit&&age<MAXAGE){refresh().catch(()=>{});return hit;}
+    return refresh();
+  }
+  window.fetch=function(input,init){
+    try{
+      const url=typeof input==='string'?input:input.url;
+      const method=(init&&init.method)||(typeof input!=='string'&&input.method)||'GET';
+      const u=new URL(url,location.href);
+      if(method!=='GET'||u.origin!==location.origin)return orig(input,init);
+      const ttl=ttlOf(u.pathname);if(!ttl)return orig(input,init);
+      const key=u.pathname+u.search;
+      if(u.pathname==='/api/file')return fileFetch(u.href,key,ttl);
+      const c=lsGet(key);
+      if(c){
+        const age=Date.now()-c.t;
+        if(age<ttl)return Promise.resolve(mk(c));
+        if(age<MAXAGE){fill(u.href,key).catch(()=>{});return Promise.resolve(mk(c));}
+      }
+      return fill(u.href,key);
+    }catch(e){return orig(input,init);}
+  };
+  window.naiwaCacheClear=()=>{Object.keys(localStorage).filter(k=>k.startsWith(NS)).forEach(k=>localStorage.removeItem(k));if('caches' in window)caches.delete('hcvs-naiwa-files');};
+})();
+
+
+const LOADING=['奶龍正在用肚子翻公告，請勿催促…','正在連線學校伺服器…對方已讀不回','奶龍正在 Ctrl+F，請稍候','公告載入中，奶龍順便把便當吃完','重生系統載入中…⚡','奶龍正在跟教官借公文，教官說要簽三份'];
+const FAIL=['奶龍滑倒了（奶龍沒事，伺服器有事）','學校伺服器被奶龍坐壞了，請稍後再試','連線失敗：對方拒絕了你，跟你的暗戀一樣','503：學校伺服器正在重生中'];
+const EMPTY=['奶龍翻遍三界六道，查無此人','這裡原本有東西的，直到奶龍餓了','什麼都沒有，跟奶龍的腦袋一樣乾淨'];
+const pickLine=a=>a[Math.random()*a.length|0];
+const H='https://www.nehs.hc.edu.tw', P=H+'/?page_id=';
+const L=(t,h,sub)=>({t,h,sub});
+const ADMIN=[L('校長室',P+'67'),L('教務處',P+'88'),L('學務處',P+'91'),L('總務處',P+'41'),L('輔導室',P+'375'),L('圖書館',P+'81'),L('人事室',P+'69'),L('主計室',P+'79'),L('資訊室',P+'26'),L('健康中心',P+'2215')];
+const TEACH=[L('雙語部','https://ibsh.nehs.hc.edu.tw/'),L('國小部','https://elem.nehs.hc.edu.tw/'),L('幼兒園','https://kd.nehs.hc.edu.tw/'),L('英文資訊','https://engweb.nehs.hc.edu.tw/')];
+const OTHER=[L('實中概況',P+'20353'),L('實中簡史',P+'385'),L('設校宗旨',P+'387'),L('師生概況',P+'389'),L('實中地圖',P+'391'),L('實中園地',H+'/?p=12553')];
+const IC='';
+const QUICK=[
+ ['公告訊息',H+'/?cat=8','/img/nl0.webp?v=2','全校最新消息'],
+ ['榮譽榜',H+'/?cat=4','/img/nl1.webp?v=2','競賽與升學'],
+ ['學生活動',H+'/?cat=6','/img/nl2.webp?v=2','社團與營隊'],
+ ['招生資訊',H+'/?cat=5','/img/nl3.webp?v=2','入學與轉學'],
+ ['校務行政',H+'/?cat=1','/img/nl4.webp?v=2','法規與公告'],
+ ['教師相關',H+'/?cat=7','/img/nl5.webp?v=2','研習與徵才'],
+ ['實中園地',H+'/?p=12553','/img/nl6.webp?v=2','86~115 年刊物'],
+ ['實中地圖',P+'391','/img/nl7.webp?v=2','校園位置']];
+const LINKS=[
+ ['學生與家長',[L('招生資訊',H+'/?cat=5'),L('學生活動',H+'/?cat=6'),L('實中園地',H+'/?p=12553'),L('學生手冊',P+'20353')]],
+ ['行政與教師',[L('校務行政',H+'/?cat=1'),L('教師相關',H+'/?cat=7'),L('人事室',P+'69'),L('主計室',P+'79')]],
+ ['校園宣導',[L('性別平等教育網','https://www.gender.edu.tw/'),L('友善校園學生事務與輔導工作資訊網','https://friendlycampus.k12ea.gov.tw/Portal'),L('人權兩公約宣導','https://www.humanrights.moj.gov.tw/'),L('品德教育資源網','https://ce.naer.edu.tw/')]],
+ ['政府與其他資訊',[L('教育部','https://www.edu.tw/'),L('國民及學前教育署','https://www.k12ea.gov.tw/ap/index.aspx'),L('新竹科學園區管理局','https://www.sipa.gov.tw/'),L('新竹市政府','https://www.hccg.gov.tw/'),L('全國法規資料庫','https://law.moj.gov.tw/index.aspx'),L('我的E政府','https://www.gov.tw/')]]];
+const FTABS=[['公告訊息','8'],['榮譽榜','4'],['學生活動','6'],['招生資訊','5']];
+const NTABS=[['公告訊息','8'],['榮譽榜','4'],['學生活動','6'],['招生資訊','5'],['校務行政','1'],['教師相關','7']];
+const UNITS={"1":[["-1","全部"],["61","人事室公告訊息"],["52","教務處公告訊息"],["53","學務處公告訊息"],["64","資訊室公告訊息"],["5","招生資訊"],["82","校長室公告訊息"],["41","實中園地"],["6","學生活動"],["63","圖書館公告訊息"],["54","輔導室公告訊息"],["56","雙語部公告訊息"],["38","升大學"],["84","中學部法令規章"],["60","總務處公告訊息"],["7","教師相關"],["32","重要發布"],["36","升學資訊"],["44","國中小幼新生"],["229","教師支持"],["94","人事室法令規章"],["65","健康中心公告訊息"],["45","國中小幼轉學"],["4","榮譽榜"],["57","國小部公告訊息"]],"4":[["-1","全部"],["52","教務處公告訊息"],["63","圖書館公告訊息"],["53","學務處公告訊息"],["54","輔導室公告訊息"],["4","榮譽榜"],["82","校長室公告訊息"],["64","資訊室公告訊息"],["55","科學班公告訊息"],["8","公告訊息"],["38","升大學"],["58","中學部公告訊息"],["1","校務行政"],["5","招生資訊"],["6","學生活動"],["56","雙語部公告訊息"]],"5":[["-1","全部"],["52","教務處公告訊息"],["1","校務行政"],["44","國中小幼新生"],["45","國中小幼轉學"]],"6":[["-1","全部"],["53","學務處公告訊息"],["54","輔導室公告訊息"],["52","教務處公告訊息"],["64","資訊室公告訊息"],["63","圖書館公告訊息"],["38","升大學"],["6","學生活動"],["61","人事室公告訊息"],["36","升學資訊"],["65","健康中心公告訊息"],["82","校長室公告訊息"],["57","國小部公告訊息"],["7","教師相關"]],"7":[["-1","全部"],["52","教務處公告訊息"],["61","人事室公告訊息"],["53","學務處公告訊息"],["54","輔導室公告訊息"],["63","圖書館公告訊息"],["1","校務行政"],["6","學生活動"],["229","教師支持"],["95","主計室法令規章"],["38","升大學"],["94","人事室法令規章"]],"8":[["-1","全部"],["52","教務處公告訊息"],["6","學生活動"],["53","學務處公告訊息"],["61","人事室公告訊息"],["38","升大學"],["1","校務行政"],["63","圖書館公告訊息"],["64","資訊室公告訊息"],["36","升學資訊"],["54","輔導室公告訊息"],["5","招生資訊"],["7","教師相關"],["41","實中園地"],["4","榮譽榜"],["82","校長室公告訊息"],["31","法令規章"],["84","中學部法令規章"],["44","國中小幼新生"],["229","教師支持"],["65","健康中心公告訊息"],["45","國中小幼轉學"],["57","國小部公告訊息"],["58","中學部公告訊息"],["128","出納組各類表單"],["117","人事室各類委員會"],["95","主計室法令規章"],["258","資通安全相關"],["94","人事室法令規章"],["59","幼兒園公告訊息"]]};
+const ATTRS={"1":[["-1","全部"],["法令規章","法令規章"],["電子刊物","電子刊物"],["重要公告","重要公告"],["資安宣導","資安宣導"],["政令宣導","政令宣導"],["資訊安全","資訊安全"],["委員名單","委員名單"],["國中會考","國中會考"],["資安訊息","資安訊息"],["親師座談","親師座談"],["公職退撫","公職退撫"],["自學申請","自學申請"],["錄取公告","錄取公告"],["繁星推薦","繁星推薦"],["學習歷程","學習歷程"],["校務系統","校務系統"],["停課標準","停課標準"],["升學榜單","升學榜單"],["免修複選","免修複選"],["職舍出借","職舍出借"],["出國報告","出國報告"],["國三模考","國三模考"],["教職留停","教職留停"],["疫苗接種","疫苗接種"],["特教指引","特教指引"],["學務創新","學務創新"],["防貪指引","防貪指引"],["抽獎活動","抽獎活動"],["反賄宣導","反賄宣導"],["行政日曆","行政日曆"]],"4":[["-1","全部"],["得獎名單","得獎名單"],["獲獎名單","獲獎名單"],["學科競賽","學科競賽"],["科展獲獎","科展獲獎"],["升學榜單","升學榜單"],["語文競賽","語文競賽"],["恭喜獲獎","恭喜獲獎"],["獲獎資訊","獲獎資訊"],["物奧金牌","物奧金牌"],["得獎資訊","得獎資訊"],["奧匹入選","奧匹入選"],["榮譽榜","榮譽榜"],["狂賀","狂賀"],["榜單公告","榜單公告"],["校內科展","校內科展"],["國中會考","國中會考"],["金榜題名","金榜題名"],["數奧銅牌","數奧銅牌"],["國際科展","國際科展"],["亞太數奧","亞太數奧"],["傑出表現","傑出表現"],["泳賽得獎","泳賽得獎"],["物辯銀牌","物辯銀牌"],["全國賽得獎","全國賽得獎"],["複賽獲獎","複賽獲獎"],["奧匹奪銀","奧匹奪銀"],["全國科展","全國科展"],["化奧銀牌","化奧銀牌"],["亞洲物奧","亞洲物奧"],["二區科展","二區科展"]],"5":[["-1","全部"],["本校招生","本校招生"],["免試榜單","免試榜單"],["獨招榜單","獨招榜單"],["直升榜單","直升榜單"],["錄取公告","錄取公告"],["審查結果","審查結果"],["得獎名單","得獎名單"],["入班公告","入班公告"],["成績公告","成績公告"],["國中編班","國中編班"],["徵件活動","徵件活動"],["成績查詢","成績查詢"],["竹苗免試","竹苗免試"],["轉學招生","轉學招生"],["高中獨招","高中獨招"],["備取聯絡","備取聯絡"],["科學班甄選","科學班甄選"],["招生審驗","招生審驗"],["重要公告","重要公告"],["科學班","科學班"],["教育會考","教育會考"]],"6":[["-1","全部"],["大學營隊","大學營隊"],["競賽資訊","競賽資訊"],["活動資訊","活動資訊"],["營隊資訊","營隊資訊"],["大學導覽","大學導覽"],["寒假營隊","寒假營隊"],["比賽資訊","比賽資訊"],["營隊活動","營隊活動"],["大學開放","大學開放"],["獎助學金","獎助學金"],["代表遴選","代表遴選"],["花燈競賽","花燈競賽"],["急難救助","急難救助"],["線上研習","線上研習"],["書法比賽","書法比賽"],["法令規章","法令規章"],["徵選活動","徵選活動"],["競賽活動","競賽活動"],["教師研習","教師研習"],["測驗資訊","測驗資訊"],["閱讀活動","閱讀活動"],["大學活動","大學活動"],["語言認證","語言認證"],["大學博覽","大學博覽"],["招生說明","招生說明"],["海外遊學","海外遊學"],["專題競賽","專題競賽"],["徵文活動","徵文活動"],["選手培訓","選手培訓"],["講座資訊","講座資訊"]],"7":[["-1","全部"],["教師研習","教師研習"],["法令規章","法令規章"],["教師支持","教師支持"],["第二專長","第二專長"],["教學資源","教學資源"],["公教退撫","公教退撫"],["教師介聘","教師介聘"],["教案徵選","教案徵選"],["補助申請","補助申請"],["特教研習","特教研習"],["教師培訓","教師培訓"],["公教福利","公教福利"],["公教保險","公教保險"],["雙語教學","雙語教學"],["研習資訊","研習資訊"],["教師權益","教師權益"],["創新教學","創新教學"],["職舍出借","職舍出借"],["商借教師","商借教師"],["專題講座","專題講座"],["重要資訊","重要資訊"],["教職留停","教職留停"],["疫苗接種","疫苗接種"],["教職進修","教職進修"],["人才訓練","人才訓練"],["特教指引","特教指引"],["教案甄選","教案甄選"],["閱讀推動","閱讀推動"],["資安研習","資安研習"],["陸委會函","陸委會函"]],"8":[["-1","全部"],["教師研習","教師研習"],["大學營隊","大學營隊"],["活動資訊","活動資訊"],["得獎名單","得獎名單"],["競賽資訊","競賽資訊"],["法令規章","法令規章"],["升學資訊","升學資訊"],["營隊資訊","營隊資訊"],["資安宣導","資安宣導"],["進修資訊","進修資訊"],["獲獎名單","獲獎名單"],["大學導覽","大學導覽"],["電子刊物","電子刊物"],["教師支持","教師支持"],["資訊安全","資訊安全"],["學科競賽","學科競賽"],["科展獲獎","科展獲獎"],["重要公告","重要公告"],["升學榜單","升學榜單"],["教師介聘","教師介聘"],["寒假營隊","寒假營隊"],["大學獨招","大學獨招"],["大學招生","大學招生"],["特殊選才","特殊選才"],["政令宣導","政令宣導"],["語文競賽","語文競賽"],["研習資訊","研習資訊"],["在職專班","在職專班"],["教學資源","教學資源"],["權利公約","權利公約"]]};
+
+const NL='<img class="nl" src="/img/nl2.webp?v=2" alt="" loading="lazy" draggable="false">';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const A=(l,cls='')=>`<a class="${cls}" href="${esc(l.h)}" target="_blank" rel="noopener">${esc(l.t)}</a>`;
+const tree=list=>list.map(l=>A(l)+(l.sub?`<div class="sub">${l.sub.map(s=>A(s)).join('')}</div>`:'')).join('');
+
+/* gate */
+function enter(){document.body.classList.remove('locked');$('#gate').remove();boot();}
+
+$('#agree')&&($('#agree').onclick=()=>{sessionStorage.setItem('nehs-naiwa-ok','1');enter();});
+$('#disagree')&&($('#disagree').onclick=()=>{document.querySelectorAll('body>*:not(#bye)').forEach(e=>e.remove());$('#bye').style.display='flex';});
+
+/* 奶龍互動 */
+const LINES=['我是奶龍！我才是奶龍！','我不是胖，我是被段考壓扁的','重生回到開學前，我發誓這次一定要讀書，然後我又睡著了','別人重生奪權復仇，奶龍重生只想吃福利社','數學考卷的紅筆，是我前世的愛人','一週就那七天，五天都在上課，兩天在補考','教官的眼神，比我的未來還銳利','你點我一下，我就少一塊肉，但奶龍願意','我不懂三角函數，但我懂你','學測倒數？奶龍只會倒立','學習歷程寫到第三頁，奶龍已經在想晚餐吃什麼','公民考卷問我價值衝突，我說早餐跟睡眠','自然組說能量守恆，奶龍說睡眠不守恆','英文雜誌的 CD 我聽完了，只記得封面','繁星點點，奶龍點的是宵夜','個人申請六個志願，我填了六個奶龍','班排前十名沒有我，但便當榜我是第一','自習課的安靜，是奶龍最大的謊言','老師說這題會考，奶龍說這題會烤','你以為我在笑？我是在哭，只是長這樣','福利社的麵包，是我活下去的唯一理由','這不是肥肉，這是我的散熱片','摸我肚子，下次段考加十分（騙你的，加一分）','我要成為台大人的男人！','科學班實驗做了三小時，結論是奶龍很餓','雙語部的英文聽力，奶龍只聽得懂 lunch'];
+function say(el,t){el.textContent=t;el.parentElement.classList.add('talk');clearTimeout(el._t);el._t=setTimeout(()=>el.parentElement.classList.remove('talk'),2400);}
+function burst(x,y){for(let i=0;i<8;i++){const d=document.createElement('div');d.className='burst';d.innerHTML='<img src="/img/nl'+((Math.random()*8)|0)+'.webp?v=2" alt="" style="width:100%;height:100%;object-fit:contain">';d.style.left=(x-18)+'px';d.style.top=(y-18)+'px';document.body.appendChild(d);const a=Math.PI*2*i/8,r=90+Math.random()*50;requestAnimationFrame(()=>requestAnimationFrame(()=>{d.style.transform=`translate(${Math.cos(a)*r}px,${Math.sin(a)*r}px) rotate(${Math.random()*360}deg) scale(.6)`;d.style.opacity='0';}));setTimeout(()=>d.remove(),1000);}}
+function initNL(){
+  const bg=$('#nl-bg');for(let i=0;i<10;i++){const z=40+Math.random()*60;bg.insertAdjacentHTML('beforeend',`<img src="/img/nl${i%8}.webp?v=2" alt="" style="left:${Math.random()*95}%;width:${z}px;height:${z}px;animation-duration:${18+Math.random()*20}s;animation-delay:-${Math.random()*30}s">`);}
+  const pet=$('#nl-pet'),pb=$('#pbub');let n=1;
+  pet.onclick=e=>{say(pb,LINES[n++%LINES.length]);burst(e.clientX,e.clientY);};
+  setTimeout(()=>say(pb,'恭喜你刷到實中奶龍，一輩子才出一次，不轉發段考全倒'),1200);
+  const m=$('#mascot'),mb=$('#mbub');let mi=0;if(m)m.onclick=e=>{mi=(mi+1)%8;$('#mimg').src='/img/nl'+mi+'.webp?v=2';mb.textContent=LINES[Math.floor(Math.random()*LINES.length)];burst(e.clientX,e.clientY);};
+  const CL=['喔哈哈哈哈哈哈'];
+  const cn=$('#corner'),cb=$('#cbub');let ci=0;
+  if(cn)cn.onclick=e=>{cb.textContent=CL[ci++%CL.length];cn.classList.add('talk');clearTimeout(cn._t);cn._t=setTimeout(()=>cn.classList.remove('talk'),2200);burst(e.clientX,e.clientY);};
+  let pi=3;const pet0=pet.onclick;pet.onclick=e=>{pi=(pi+1)%8;$('#pimg').src='/img/nl'+pi+'.webp?v=2';pet0(e);};
+}
+
+let booted=false;
+function boot(){ if(booted) return; booted=true;
+  const ya=$('#st-age');if(ya)ya.textContent=String(new Date().getFullYear()-1983);
+  /* menu */
+  const M=[['行政單位',tree(ADMIN),''],['教學單位',tree(TEACH),''],['其他單位',tree(OTHER),''],
+    ['快速入口',QUICK.map(q=>A({t:q[0],h:q[1]})).join(''),''],
+    ['相關連結',LINKS.map(g=>`<div><h6>${g[0]}</h6>${tree(g[1])}</div>`).join(''),'cols']];
+  $('#menu').innerHTML=M.map(m=>`<li><button type="button">${m[0]} ▾</button><div class="drop ${m[2]}">${m[1]}</div></li>`).join('')+'<li><button type="button" onclick="location.hash=\'news\'">最新消息</button></li>';
+  document.querySelectorAll('.menu>li>button').forEach(b=>b.onclick=e=>{e.stopPropagation();const li=b.parentElement,o=li.classList.contains('open');document.querySelectorAll('.menu>li').forEach(x=>x.classList.remove('open'));if(!o&&li.querySelector('.drop'))li.classList.add('open');});
+  document.addEventListener('click',e=>{if(!e.target.closest('.menu'))document.querySelectorAll('.menu>li').forEach(x=>x.classList.remove('open'));});
+  $('#hamb').onclick=()=>$('#menu').classList.toggle('show');
+
+  $('#quick').innerHTML=QUICK.map(q=>`<a class="q" href="${esc(q[1])}" target="_blank" rel="noopener"><img src="${IC+q[2]}" alt="" loading="lazy"><div><b>${q[0]}</b><small>${q[3]}</small></div><img class="peek" src="/img/nl${QUICK.indexOf(q)%8}.webp" alt="" loading="lazy"></a>`).join('');
+  $('#fq1').innerHTML=QUICK.slice(0,6).map(q=>A({t:q[0],h:q[1]})).join('');
+  $('#fq2').innerHTML=tree(LINKS[0][1].slice(0,3));
+  $('#unitcards').innerHTML=[['行政單位',ADMIN],['教學單位',TEACH],['其他單位',OTHER]].map(([n,l])=>`<div class="ucard"><h3><span>${NL}${n}</span><i>${l.length} 個</i></h3><ul>${l.map(x=>`<li>${A(x)}${x.sub?`<div class="sub">${x.sub.map(s=>A(s)).join('')}</div>`:''}</li>`).join('')}</ul></div>`).join('');
+  $('#linkgrid').innerHTML=LINKS.map(g=>`<div class="lg"><h4>${g[0]}</h4>${tree(g[1])}</div>`).join('');
+
+  carousel(); feat(0); initNews(); initNL();
+}
+
+/* modal */
+function modal(title,html){$('#mt').textContent=title;$('#mb').innerHTML=html;$('#modal').classList.add('on');document.body.classList.add('modal-open');}
+function modalDoc(title,doc){modal(title,'');const f=document.createElement('iframe');f.className='f';f.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');f.srcdoc='<!doctype html><meta charset=utf-8><base target=_blank><style>body{font-family:"Noto Sans TC",sans-serif;line-height:1.7;margin:0;padding:4px}img,iframe{max-width:100%}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:4px}</style>'+doc;$('#mb').appendChild(f);}
+
+/* 公告原生顯示：攔截 show.php?nid= 連結 */
+const NID_RE=/news_view\/show\.php\?nid=(\d+)/;
+const fmtSize=n=>n>1048576?(n/1048576).toFixed(1)+' MB':n>1024?Math.round(n/1024)+' KB':n+' B';
+function sanitize(html){
+  const t=document.createElement('template');t.innerHTML=html;
+  t.content.querySelectorAll('script,style,link,meta,object,embed,form,base').forEach(e=>e.remove());
+  t.content.querySelectorAll('*').forEach(e=>{[...e.attributes].forEach(a=>{const n=a.name.toLowerCase(),v=a.value.trim().toLowerCase();
+    if(n.startsWith('on')||((n==='href'||n==='src')&&v.startsWith('javascript:'))||n==='style'&&/expression|url\s*\(/.test(v))e.removeAttribute(a.name);});
+    if(e.tagName==='A'){e.target='_blank';e.rel='noopener noreferrer';}
+    if(e.tagName==='IFRAME'){const ok=/^https:\/\/(drive\.google\.com|docs\.google\.com|www\.youtube\.com|www\.youtube-nocookie\.com|www\.facebook\.com)\//.test(e.getAttribute('src')||'');if(!ok){const a=document.createElement('a');a.href=e.getAttribute('src')||'#';a.textContent='開啟嵌入內容';a.target='_blank';e.replaceWith(a);}else{e.removeAttribute('width');e.setAttribute('loading','lazy');}}
+    if(e.tagName==='IMG'){e.loading='lazy';e.removeAttribute('width');e.removeAttribute('height');const src=e.getAttribute('src')||'';if(/^https:\/\/www\.hccvs\.hc\.edu\.tw\//.test(src))e.setAttribute('src','/api/file?u='+encodeURIComponent(src));}
+  });
+  return t.innerHTML;
+}
+async function openNews(nid,fallback,href){
+  modal(fallback||'公告','<div class="loading">'+NL+pickLine(LOADING)+'</div>');
+  try{const r=await fetch('/api/show?nid='+nid);if(!r.ok)throw 0;const d=await r.json();
+    $('#mt').textContent=d.title||fallback||'公告';
+    const files=d.files.length?`<div class="art-files"><b>📎 附件（${d.files.length}）</b>${d.files.map(f=>`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.name)}<small>${fmtSize(f.size)}</small></a>`).join('')}</div>`:'';
+    $('#mb').innerHTML=`<div class="art"><div class="art-meta"><span>🏢 ${esc(d.unit)}</span><span>👤 ${esc(d.person)}</span><span>🕒 ${esc(d.time)}</span></div>${files}<div class="art-body">${sanitize(d.content)||'<p class="loading">'+NL+'這則公告只有標題，內文被奶龍吃了</p>'}</div><div class="art-foot"><a data-raw="1" class="btn btn-o" href="${esc(href)}" target="_blank" rel="noopener">在學校官網開啟原文</a></div></div>`;
+    $('#mb').scrollTop=0;
+  }catch(e){$('#mb').innerHTML='<div class="loading">'+NL+pickLine(FAIL)+`<br><br><a data-raw="1" class="btn btn-y" href="${esc(href)}" target="_blank" rel="noopener">改去官網看</a></div>`;}
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;
+  if(a.dataset.raw)return;const m=a.href.match(NID_RE);if(!m)return;
+  e.preventDefault();openNews(m[1],a.textContent.trim()||a.querySelector('img')?.alt||'',a.href);
+},true);
+
+$('#mx').onclick=()=>{$('#modal').classList.remove('on');$('#mb').innerHTML='';document.body.classList.remove('modal-open');};
+$('#modal').onclick=e=>{if(e.target.id==='modal')$('#mx').click();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#mx').click();});
+
+/* carousel */
+async function carousel(){
+  try{const d=await (await fetch('/api/carousel')).json();
+    const imgs=d.slice(1).map(x=>/^https?:/.test(x.image||'')?x.image:('/api/file?u='+encodeURIComponent(H+'/'+String(x.image||'').replace(/^\//,''))));
+    if(!imgs.length)return;
+    $('#slides').innerHTML=imgs.map((s,i)=>`<img src="${s}" alt="" class="${i?'':'on'}">`).join('');
+    $('#dots').innerHTML=imgs.map((s,i)=>`<button class="${i?'':'on'}" aria-label="第${i+1}張"></button>`).join('');
+    let k=0;const go=n=>{const I=$('#slides').children,D=$('#dots').children;I[k].classList.remove('on');D[k].classList.remove('on');k=(n+imgs.length)%imgs.length;I[k].classList.add('on');D[k].classList.add('on');};
+    [...$('#dots').children].forEach((b,i)=>b.onclick=()=>go(i));
+    setInterval(()=>go(k+1),+(d[0].playinterval||4000)+1000);
+  }catch(e){}
+}
+
+
+/* 預設封面：ischool 的 default.jpeg 換成奶龍雷霆海報（SVG 動態生成） */
+function coverFor(title,tab){
+  const t=String(title).replace(/\(\d{7}\)/,'').trim();
+  const big=t.length>16?t.slice(0,16)+'…':t;
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs><radialGradient id="g" cx="30%" cy="35%" r="85%"><stop offset="0" stop-color="#fff3b0"/><stop offset=".55" stop-color="#ffcd00"/><stop offset="1" stop-color="#ff9f1c"/></radialGradient>
+<pattern id="p" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><rect width="60" height="60" fill="none"/><path d="M0 30h60" stroke="#fff" stroke-opacity=".18" stroke-width="14"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<g fill="#1a1a2e" font-family="Noto Serif TC,serif" font-weight="900">
+<text x="60" y="120" font-size="44" fill="#c0392b">⚡ 奶龍雷霆捷報 ⚡ ${esc(tab)}</text>
+<text x="60" y="260" font-size="78">${esc(big)}</text>
+<text x="60" y="360" font-size="40" font-weight="700">前世沒上榜的，這一世都上了</text>
+<text x="60" y="600" font-size="30" font-weight="700" fill="#5b4300">非官方 · 純玩梗 · 以學校官網為準</text></g>
+<image href="${location.origin}/img/nl0.webp?v=2" x="820" y="250" width="340" height="420"/>
+</svg>`;
+  return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+}
+/* featured tabs */
+$('#ftabs').innerHTML=FTABS.map((t,i)=>`<button data-i="${i}">${t[0]}</button>`).join('');
+$('#ftabs').onclick=e=>{const b=e.target.closest('button');if(b)feat(+b.dataset.i);};
+const tabItem=(x,cls)=>x.content_type==='url'?`<a class="${cls}" href="${esc(x.content)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:`<button class="${cls}" data-nid="${esc(x.newsId)}" data-title="${esc(x.title)}">${esc(x.title)}</button>`;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-nid]');if(!b)return;const nid=+b.dataset.nid,t=b.dataset.title;openNews(nid,t,H+'/ischool/public/news_view/show.php?nid='+nid);});
+let fcur=0;
+async function feat(i){fcur=i;[...$('#ftabs').children].forEach((b,j)=>b.classList.toggle('on',i===j));
+  $('#flist').innerHTML='<li class="loading">'+NL+pickLine(LOADING)+'</li>';$('#fimg').innerHTML='';
+  try{const d=await (await fetch('/api/news?uid='+encodeURIComponent(FTABS[i][1])+'&field=time&order=DESC&pageNum=0&maxRows=5')).json();if(fcur!==i)return;
+    const it=d.slice(1);
+    if(it[0]){const im=it[0].news_image||'';if(!im||/default_news/.test(im))it[0].news_image=coverFor(it[0].title,FTABS[i][0]);$('#fimg').innerHTML=`<img src="${esc(it[0].news_image)}" alt="${esc(it[0].title)}">`;}
+    $('#flist').innerHTML=it.map(x=>`<li>${tabItem(x,'')}</li>`).join('')||'<li class="loading">'+NL+pickLine(EMPTY)+'</li>';
+    $('#fmore').style.display=d[0].totalRows>it.length?'':'none';
+  }catch(e){$('#flist').innerHTML='<li class="loading">'+pickLine(FAIL)+'</li>';}
+}
+$('#fmore').onclick=async()=>{const t=FTABS[fcur];modal('更多'+t[0],'<div class="loading">'+NL+pickLine(LOADING)+'</div>');
+  const d=await (await fetch('/api/news?uid='+encodeURIComponent(t[1])+'&field=time&order=DESC&pageNum=0&maxRows=100')).json();
+  $('#mb').innerHTML='<div class="mlist">'+d.slice(1).map(x=>tabItem(x,'')).join('')+'</div>';
+  $('#mb').querySelectorAll('button').forEach(b=>{b.style.cssText='display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px dashed var(--border);padding:10px 0';});};
+
+/* news board */
+const NS={tab:0,page:0,field:'time',order:'DESC',unit:'-1',attr:'-1',kw:'',total:0,rows:42,rel:false,note:''};
+function initNews(){
+  $('#ntabs').innerHTML=NTABS.map((t,i)=>`<button data-i="${i}">${t[0]}</button>`).join('');
+  $('#ntabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;NS.tab=+b.dataset.i;NS.page=0;NS.unit='-1';NS.attr='-1';NS.rel=false;NS.kw='';$('#nkw').value='';$('#nattr').value='-1';setUnits();loadNews();};
+  $('#nf').onsubmit=e=>{e.preventDefault();setKw($('#nkw').value.trim());};
+  let kwt;$('#nkw').oninput=()=>{clearTimeout(kwt);kwt=setTimeout(()=>{const v=$('#nkw').value.trim();if(v!==NS.kw)setKw(v);},320);};
+  /* 游標一進搜尋框就先在背景把索引抓好，等打完字就直接比對 */
+  $('#nkw').addEventListener('focus',()=>{nindex(NTABS[NS.tab][1]).catch(()=>{});}, {once:false});
+  $('#nunit').onchange=()=>{NS.unit=$('#nunit').value;NS.page=0;loadNews();};
+  $('#nattr').onchange=()=>{NS.attr=$('#nattr').value;NS.page=0;loadNews();};
+  document.querySelectorAll('th[data-f]').forEach(th=>th.onclick=()=>{const f=th.dataset.f;if(NS.field===f)NS.order=NS.order==='DESC'?'ASC':'DESC';else{NS.field=f;NS.order='DESC';}NS.rel=false;NS.page=0;loadNews();});
+  setUnits();loadNews();
+}
+function setKw(v){NS.kw=v;NS.rel=!!v;NS.page=0;loadNews();}
+function setUnits(){const uid=NTABS[NS.tab][1];const fill=(sel,list)=>{$(sel).innerHTML=(list||[['-1','全部']]).map(o=>`<option value="${o[0]}">${esc(o[1])}</option>`).join('');};fill('#nunit',UNITS[uid]);fill('#nattr',ATTRS[uid]);}
+const NROW=x=>{const href=x.content_type==='url'?x.content:H+'/ischool/public/news_view/show.php?nid='+x.newsId;const col=x.title_color?` style="color:#${esc(x.title_color)}"`:'';
+  return `<tr><td class="d">${esc(x.time)}</td><td class="t">${+x.top?'<span class="pin">置頂</span>':''}<a href="${esc(href)}" target="_blank" rel="noopener"${col} title="${esc(x.title_hint||x.title)}">${esc(x.title)}</a></td><td class="u"><span>${esc(x.name)}</span></td><td class="c">${esc(x.clicks)}</td></tr>`;};
+const NBAY='奶龍翻遍三界六道，查無此人';
+
+/* 同義詞：字面模糊救不了「段考 vs 期中考」這種講法差異 */
+const KW_ALIAS={'段考':['期中考','定期評量','期末考'],'模考':['模擬考'],'冷氣':['空調'],'營養午餐':['團膳','午餐'],'畢旅':['畢業旅行','畢業參訪'],'獎學金':['獎助學金','助學金','清寒'],'重補修':['重修','補修'],'選課':['選修','加退選'],'請假':['事假','病假','公假']};
+/* ===== 模糊搜尋（Fuse.js）===== */
+const FZ={uid:'',rows:null,fuse:null,p:null};
+function ldScript(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.async=1;s.onload=ok;s.onerror=no;document.head.appendChild(s);});}
+async function nindex(uid){
+  for(let i=0;i<3;i++){
+    if(FZ.rows&&FZ.uid===uid)return FZ.rows;
+    if(!FZ.p)FZ.p=loadIndex(uid).finally(()=>{FZ.p=null;});
+    await FZ.p;                       // 別的 tab 在抓也一起等，等完再看是不是自己要的
+  }
+  return FZ.rows;
+}
+async function loadIndex(uid){
+  if(!window.Fuse)await ldScript('/vendor/fuse.min.js?v=7.1.0');
+  const r=await fetch('/api/nindex?uid='+encodeURIComponent(uid));
+  if(!r.ok)throw new Error('index '+r.status);
+  const d=await r.json();
+  const rows=d.rows.map(a=>({newsId:a[0],time:a[1],title:a[2],title_hint:a[3],name:a[4],clicks:a[5],top:a[6],content_type:a[7]?'url':'news',content:a[7],unit:String(a[8]),attr:String(a[9]),unit_name:a[10],attr_name:a[11]}));
+  FZ.uid=uid;
+  FZ.rows=rows;
+  FZ.fuse=new Fuse(rows,{includeScore:true,ignoreLocation:true,threshold:0.4,minMatchCharLength:1,
+    keys:[{name:'title',weight:0.72},{name:'title_hint',weight:0.08},{name:'unit_name',weight:0.12},{name:'attr_name',weight:0.08}]});
+  return rows;
+}
+async function fuzzyNews(uid){
+  const kw=NS.kw;
+  $('#nbody').innerHTML='<tr><td colspan="4" class="loading">'+NL+'奶龍正在把整櫃公告倒出來做模糊比對…</td></tr>';
+  $('#npager').innerHTML='';
+  try{
+    await nindex(uid);
+    if(NS.kw!==kw)return;
+    const u=NS.unit,a=NS.attr;
+    const pool=FZ.rows.filter(r=>(u==='-1'||r.unit===u)&&(a==='-1'||r.attr===a));
+    const keep=new Set(pool);
+    const hits=new Map();
+    for(const term of [kw,...(KW_ALIAS[kw]||[])]){
+      for(const h of FZ.fuse.search(term)){
+        if(!keep.has(h.item))continue;
+        const cur=hits.get(h.item.newsId);
+        if(!cur||h.score<cur.score)hits.set(h.item.newsId,{score:h.score,item:h.item});
+      }
+    }
+    let list=[...hits.values()];
+    if(NS.rel)list.sort((x,y)=>x.score-y.score);
+    else{const f=NS.field,sgn=NS.order==='DESC'?-1:1;
+      list.sort((x,y)=>{const A=x.item[f==='issuer'?'name':f==='title'?'title':f==='clicks'?'clicks':'time'],B=y.item[f==='issuer'?'name':f==='title'?'title':f==='clicks'?'clicks':'time'];
+        return f==='clicks'?(A-B)*sgn:String(A).localeCompare(String(B),'zh-Hant')*sgn;});}
+    NS.total=Math.ceil(list.length/NS.rows);
+    NS.note='模糊比對 '+list.length.toLocaleString()+' 筆';
+    if(NS.tab===0&&NS.unit==='-1'&&NS.attr==='-1')$('#st-news').textContent=FZ.rows.length.toLocaleString();
+    const it=list.slice(NS.page*NS.rows,(NS.page+1)*NS.rows).map(h=>h.item);
+    $('#nbody').innerHTML=it.length?it.map(NROW).join(''):'<tr><td colspan="4" class="loading">'+NL+NBAY+'</td></tr>';
+    pager();
+  }catch(e){$('#nbody').innerHTML='<tr><td colspan="4" class="loading">模糊搜尋的索引被奶龍吃掉了，請稍後再試</td></tr>';$('#npager').innerHTML='';}
+}
+async function loadNews(){
+  const uid=NTABS[NS.tab][1];
+  [...$('#ntabs').children].forEach((b,j)=>b.classList.toggle('on',NS.tab===j));
+  document.querySelectorAll('th[data-f]').forEach(th=>{const on=th.dataset.f===NS.field;th.classList.toggle('sorted',on);th.querySelector('.ar').textContent=on?(NS.order==='DESC'?'▼':'▲'):'';});
+  NS.note='';
+  if(NS.kw)return fuzzyNews(uid);
+  $('#nbody').innerHTML='<tr><td colspan="4" class="loading">'+NL+pickLine(LOADING)+'</td></tr>';
+  let flock=[];if(NS.unit!=='-1')flock.push('unit_'+NS.unit);if(NS.attr!=='-1')flock.push('attr_'+NS.attr);
+  const q=new URLSearchParams({uid,field:NS.field,order:NS.order,pageNum:NS.page,maxRows:NS.rows,flock:flock.join('-')});
+  try{const d=await (await fetch('/api/news?'+q)).json();
+    const meta=d[0],it=d.slice(1);NS.total=+meta.totalPages||0;
+    if(NS.tab===0&&!NS.unit.startsWith('x')&&NS.unit==='-1'&&NS.attr==='-1'&&meta.totalRows)$('#st-news').textContent=(+meta.totalRows).toLocaleString();
+    $('#nbody').innerHTML=it.length?it.map(NROW).join(''):'<tr><td colspan="4" class="loading">'+NL+NBAY+'</td></tr>';
+    pager();
+  }catch(e){$('#nbody').innerHTML='<tr><td colspan="4" class="loading">'+pickLine(FAIL)+'</td></tr>';$('#npager').innerHTML='';}
+}
+function pager(){const t=NS.total,p=NS.page;if(t<=1){$('#npager').innerHTML=NS.note?`<span class="info">${NS.note}</span>`:'';return;}
+  let s=Math.max(0,p-3),e=Math.min(t,s+7);s=Math.max(0,e-7);
+  let h=`<button data-p="0" ${p?'':'disabled'}>«</button><button data-p="${p-1}" ${p?'':'disabled'}>‹</button>`;
+  for(let i=s;i<e;i++)h+=`<button data-p="${i}" class="${i===p?'on':''}">${i+1}</button>`;
+  h+=`<button data-p="${p+1}" ${p<t-1?'':'disabled'}>›</button><button data-p="${t-1}" ${p<t-1?'':'disabled'}>»</button><span class="info">第 ${p+1} / ${t} 頁${NS.note?' · '+NS.note:''}</span>`;
+  $('#npager').innerHTML=h;$('#npager').querySelectorAll('button[data-p]').forEach(b=>b.onclick=()=>{NS.page=+b.dataset.p;loadNews();$('#news').scrollIntoView();});}
+if(sessionStorage.getItem('nehs-naiwa-ok')==='1') enter();
+</script>
+</body>
+</html>
